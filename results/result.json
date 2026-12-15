@@ -1,0 +1,16 @@
+{
+ "name": "cls_vit",
+ "group": "CLS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "top1",
+ "value": 0.9392,
+ "chance": 0.0278,
+ "first10_loss": 0.94145,
+ "last10_loss": 0.05797,
+ "gpu_h": 0.083,
+ "gpu": "0",
+ "date": "2026-12-14 10:22",
+ "notes": "ImageNet-pretrained, fine-tuned 5 epochs at 224 px (adapted)"
+}
